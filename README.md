@@ -68,7 +68,7 @@ local-app-generator-skill/
 ## 核心功能
 
 - ✅ 元数据驱动 CRUD（定义对象→自动生成UI）
-- ✅ 智能标识生成（中文自动转拼音、英文转驼峰，可手动修改）
+- ✅ 智能标识生成（中文自动转拼音、英文转下划线，可手动修改）
 - ✅ 账号密码登录（PBKDF2-SHA256）
 - ✅ 动态菜单（多级、拖拽排序）
 - ✅ 操作日志（新旧值对比）
@@ -112,10 +112,10 @@ local-app-generator-skill/
 - "商品档案" → `shang_pin_dang_an`
 - "客户信息" → `ke_hu_xin_xi`
 
-**英文 → 驼峰**：
-- "Product Name" → `productName`
-- "Customer Info" → `customerInfo`
-- "Order Date" → `orderDate`
+**英文 → 下划线**：
+- "product type" → `product_type`
+- "Product Name" → `product_name`
+- "Customer Info" → `customer_info`
 
 自动生成的标识可以手动修改，修改后不再自动覆盖。
 

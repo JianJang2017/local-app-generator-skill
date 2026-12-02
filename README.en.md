@@ -68,7 +68,7 @@ local-app-generator-skill/
 ## Core Features
 
 - ✅ Metadata-driven CRUD (define objects → auto-generate UI)
-- ✅ Smart identifier generation (Chinese auto-converts to pinyin, English to camelCase, manually editable)
+- ✅ Smart identifier generation (Chinese auto-converts to pinyin, English to snake_case, manually editable)
 - ✅ Username/password authentication (PBKDF2-SHA256)
 - ✅ Dynamic menu (multi-level, drag-to-reorder)
 - ✅ Operation logs (before/after diff)
@@ -112,10 +112,10 @@ When creating objects or fields in the web UI, identifiers are automatically gen
 - "商品档案" → `shang_pin_dang_an`
 - "客户信息" → `ke_hu_xin_xi`
 
-**English → camelCase**:
-- "Product Name" → `productName`
-- "Customer Info" → `customerInfo`
-- "Order Date" → `orderDate`
+**English → snake_case**:
+- "product type" → `product_type`
+- "Product Name" → `product_name`
+- "Customer Info" → `customer_info`
 
 Generated identifiers can be manually edited. Once edited, auto-generation stops for that field.
 
