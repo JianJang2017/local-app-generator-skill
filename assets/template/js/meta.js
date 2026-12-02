@@ -18,11 +18,9 @@
     if (!name) return '';
     name = name.trim();
 
-    // 纯英文：转小驼峰
+    // 纯英文：转小写+下划线（snake_case）
     if (/^[a-zA-Z\s]+$/.test(name)) {
-      return name.split(/\s+/).map((w, i) =>
-        i === 0 ? w.toLowerCase() : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()
-      ).join('');
+      return name.toLowerCase().split(/\s+/).join('_').slice(0, 40);
     }
 
     // 中文：使用 pinyin-pro 转换
